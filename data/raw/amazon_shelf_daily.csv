@@ -1,0 +1,4 @@
+date,asin,listed_price,qty,has_buy_box,rank,sessions,units_sold
+2026-12-01,B09XYZ123,125.0,20,No,4,600,12
+2026-12-01,B08CAF999,249.0,19,Yes,1,740,24
+2026-12-01,B07SND500,85.0,3,Yes,3,510,19

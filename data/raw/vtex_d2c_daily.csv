@@ -1,0 +1,4 @@
+snapshot_date,item_code,price,stock,buy_box_won,organic_pos,sessions,orders
+2026-12-01, run-neg-42 ,120.0,35,True,1,420,22
+2026-12-01,RUN-BLA-42,120.0,0,True,2,310,0
+2026-12-01,CAF-EXP-01,250.0,14,True,1,290,11

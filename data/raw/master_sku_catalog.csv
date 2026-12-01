@@ -1,0 +1,5 @@
+sku_id,product_name,brand,category,target_price,min_price_policy
+RUN-NEG-42,Zapatilla Runner X Negra 42,AeroStep,Calzado,120.0,108.0
+RUN-BLA-42,Zapatilla Runner X Blanca 42,AeroStep,Calzado,120.0,108.0
+CAF-EXP-01,Cafetera Expreso Pro Inox,BaristaHome,Electro,250.0,230.0
+AUR-BT-500,Auriculares NoiseCancel 500,SoundPeak,Audio,85.0,75.0
