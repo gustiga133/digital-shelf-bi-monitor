@@ -1,0 +1,3 @@
+date,external_id,observed_price,stock_units,buy_box_won,organic_rank,sessions,orders,channel,external_id_clean,audit_issue,sku_id,ean
+2026-12-01,MLA14892031,118.0,50,1,2,1250,48,MercadoLibre,MLA14892031,DUPLICATE_SNAPSHOT,,
+2026-12-01,MLA99999999,99.0,12,1,4,300,6,MercadoLibre,MLA99999999,UNMAPPED_EXTERNAL_ID,,
